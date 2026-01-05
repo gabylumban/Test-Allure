@@ -1,0 +1,11 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","135","Verify POST /posts creates new data","Gradle suite","2026-01-05","passed","2026-01-05","AllureAdvancedTest","Gradle test","AllureAdvancedTest","testPostRequest"
+"Verify POST /posts API creates a new post successfully","185","testPostRequest","Gradle suite","2026-01-05","passed","2026-01-05","APITest","Gradle test","APITest","testPostRequest"
+"","0","testAddition","Gradle suite","2026-01-05","passed","2026-01-05","TestExample","Gradle test","TestExample","testAddition"
+"This test attempts to log into the website using a login and a password. Fails if any error happens.
+
+Note that this test does not test 2-Factor Authentication.","166","testCatFact","Gradle suite","2026-01-05","passed","2026-01-05","allure.APITest","Gradle test","allure.APITest","testCatFact"
+"","0","test1","Gradle suite","2026-01-05","passed","2026-01-05","SimpleTest","Gradle test","SimpleTest","test1"
+"Verify GET /posts/1 API returns expected response","2681","testGetRequest","Gradle suite","2026-01-05","passed","2026-01-05","APITest","Gradle test","APITest","testGetRequest"
+"","130","Verify GET /posts/1 returns expected data","Gradle suite","2026-01-05","passed","2026-01-05","AllureAdvancedTest","Gradle test","AllureAdvancedTest","testGetRequest"
+"","0","testString","Gradle suite","2026-01-05","passed","2026-01-05","TestExample","Gradle test","TestExample","testString"
